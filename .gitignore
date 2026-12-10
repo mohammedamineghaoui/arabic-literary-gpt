@@ -1,0 +1,36 @@
+# Environments & Python caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints & temporary saves
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.tmp
+
+# Datasets & binary token files (too large for Git)
+data/
+*.bin
+*.csv
+arabic_dataset.txt
+cleaned_dataset.txt
+final_dataset.txt
+literary_*.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
